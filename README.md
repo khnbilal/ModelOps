@@ -1,4 +1,7 @@
 # ModelOps
+
+<img width="1425" height="781" alt="Screenshot 2026-12-05 at 3 22 10 PM" src="https://github.com/user-attachments/assets/875dc644-8b02-40fd-aa59-8fc0f3ed0b57" />
+
 ### End-to-End MLOps Platform for Payment Fraud Detection
 
 ModelOps is an end-to-end machine learning operations platform built around the lifecycle of a payment fraud detection model.
